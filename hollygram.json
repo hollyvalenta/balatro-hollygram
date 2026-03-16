@@ -1,0 +1,17 @@
+{
+	"name": "Hollygram",
+	"display_name": "Hollygram",
+	"id": "Hollygram",
+	"prefix": "HLY",
+	"version": "1.0.0",
+	"badge_colour": "FFFFFF",
+	"badge_text_colour": "000000",
+	"dependencies": [
+		"Steamodded (>=1.0.0~)",
+		"malverk (>=1.0.0~)"
+	],
+	"main_file": "src/hollygram.lua",
+	"description": "Adds Hollygram!",
+	"author": ["holymoleyholly"]
+
+}
